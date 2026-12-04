@@ -1,0 +1,43 @@
+body {
+  font-family: Georgia, serif;
+  background-color: seashell;
+  color: black;
+  margin: 25px;
+}
+
+h1 {
+  font-family: Arial, sans-serif;
+  color: darkred;
+  text-align: center;
+  border-bottom: 3px solid darkred;
+  padding-bottom: 10px;
+}
+
+h2 {
+  font-family: Arial, sans-serif;
+  color: maroon;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+a {
+  color: darkred;
+  font-weight: bold;
+}
+
+marquee {
+  background-color: mistyrose;
+  color: darkred;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+hr {
+  border: 1px solid darkred;
+}
